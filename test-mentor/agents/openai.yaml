@@ -1,0 +1,7 @@
+interface:
+  display_name: "Test Mentor"
+  short_description: "Learn to design and write one meaningful test at a time"
+  default_prompt: "Use $test-mentor to help me choose a test boundary and write the first regression test myself."
+
+policy:
+  allow_implicit_invocation: false
