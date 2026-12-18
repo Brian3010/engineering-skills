@@ -1,0 +1,7 @@
+interface:
+  display_name: "Feature Mentor"
+  short_description: "Plan a feature and practise building one small slice"
+  default_prompt: "Use $feature-mentor to help me design a feature and choose the first behaviour I can implement and test."
+
+policy:
+  allow_implicit_invocation: false
