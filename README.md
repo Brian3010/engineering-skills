@@ -2,6 +2,8 @@
 
 Five opt-in Codex skills for developers who want to practise making engineering decisions while working on real code. Each skill works independently. Start with the one that fits your task.
 
+**[Read the usage guide](USAGE.md)** for example prompts, expected behaviour and a workflow for combining all five skills.
+
 | Skill | What to expect |
 | --- | --- |
 | [`$debug-mentor`](debug-mentor/SKILL.md) | Test a hypothesis with one focused observation at a time. |
