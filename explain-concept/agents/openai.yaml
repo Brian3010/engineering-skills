@@ -1,0 +1,7 @@
+interface:
+  display_name: "Explain Concept"
+  short_description: "Learn a concept with examples, real values and code"
+  default_prompt: "Use $explain-concept to explain this unfamiliar idea with a small example, then connect it to my code."
+
+policy:
+  allow_implicit_invocation: false
