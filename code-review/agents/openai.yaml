@@ -1,0 +1,7 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Review a change for concrete bugs and regressions"
+  default_prompt: "Use $code-review to examine my uncommitted changes and explain the highest-impact findings first."
+
+policy:
+  allow_implicit_invocation: false
